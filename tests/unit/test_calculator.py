@@ -18,6 +18,16 @@ class TestBasicOperations:
         assert subtract(5, 3) == 2
         assert subtract(10, 4) == 6
 
+    def test_subtract_negative_numbers(self):
+        """Test subtracting negative numbers"""
+        assert subtract(9, -1) == 10
+        assert subtract(-9, 6) == -15
+
+    def test_add_negative_numbers(self):
+        """Test adding negative numbers"""
+        assert add(-2, -1) == -3
+        assert add(-9, 6) == -3
+
 class TestMultiplyDivideWithValidation:
     """Test multiplication and division with input validation."""
     
